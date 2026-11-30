@@ -1,3 +1,4 @@
+import sys
 name = sys.argv[1]
 usn = int(sys.argv[2])
 college = sys.argv[3]
